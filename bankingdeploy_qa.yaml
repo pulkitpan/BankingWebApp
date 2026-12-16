@@ -9,7 +9,7 @@ spec:
   replicas: 3
   selector:
     matchLabels:
-      app: bankwebapp-deploy-lbl
+      app: bankwebapp-app-pod
   template:
     metadata:
       labels:
