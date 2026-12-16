@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: bankingwebapp-deploy
+  namespace: __NAMESPACE__
+  labels:
+    app: bankwebapp-deploy-lbl
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: bankwebapp-deploy-lbl
+  template:
+    metadata:
+      labels:
+        app: bankwebapp-app-pod
+    spec:
+      containers:
+      - name: banking-app-container
+        image: __IMAGE__
+        ports:
+        - containerPort: 8082
+        env:
+        - name: BUILD_VERSION
+          value: "__VERSION__"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: bankingwebapp-np-service
+  namespace: __NAMESPACE__
+  labels:
+    app: bankwebapp-svc-lbl
+spec:
+  selector:
+    app: bankwebapp-app-pod
+
+  type: NodePort
+  ports:
+  - nodePort: 31022
+    port: 8082
+    targetPort: 8082
