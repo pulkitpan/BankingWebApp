@@ -37,6 +37,6 @@ spec:
 
   type: NodePort
   ports:
-  - nodePort: 31022
+  - nodePort: 31024
     port: 8082
     targetPort: 8082
