@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
       - name: banking-app-container
-        image: __IMAGE__
+        image: __IMAGE__:__VERSION__
         ports:
         - containerPort: 8082
         env:
