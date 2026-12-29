@@ -15,7 +15,7 @@ pipeline {
         PATH = "${JAVA_HOME}/bin:${env.PATH}"
 
         DOCKERHUB_CREDENTIALS = credentials('dockerloginId')
-        IMAGE_NAME = 'pulkitjain339/bankingwebappexperiment'
+        IMAGE_NAME = 'pulkitjain339/bankingwebapp'
         IMAGE_TAG = "v${BUILD_NUMBER}"
     }
     stages {
