@@ -5,7 +5,6 @@ BankingWebApp is a banking web java application used in a DevOps CI/CD project.
 The main goal of DevOps project is to automate the process of building, testing, packaging, and deploying the application.
 
 1. Technologies Used
-Technology	Purpose
 Git	Tracks changes in the application code
 GitHub	Stores the source code
 Jenkins	Automates the CI/CD pipeline
