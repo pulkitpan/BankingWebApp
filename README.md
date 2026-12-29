@@ -183,3 +183,13 @@ Build number
 Selected namespace
 Docker image version
 Build URL
+
+**Key Benefits**
+
+Automation: Reduces manual build and deployment activities.
+Consistency: Uses a defined pipeline for application delivery.
+Version Control: Tracks source code changes through Git and GitHub.
+Containerization: Packages the application using Docker.
+Environment Management: Supports separate Stage, QA, and Production deployments.
+Monitoring: Provides visibility into application and infrastructure performance.
+Notifications: Helps identify pipeline failures and deployment results.
