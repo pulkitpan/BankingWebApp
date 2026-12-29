@@ -18,7 +18,7 @@ Grafana: Displays monitoring dashboards
 
 The intended workflow is:
 
-****Developer: Makes changes to the banking application.
+Developer: Makes changes to the banking application.
 GitHub: Stores the updated code.
 Jenkins: Automatically starts the pipeline when triggered.
 Maven: Builds the application.
